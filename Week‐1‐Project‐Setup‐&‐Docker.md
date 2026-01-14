@@ -1,0 +1,28 @@
+Week 1 – Project Setup & Docker
+Objective
+
+The objective of Week 1 was to define the project scope, set up the development environment, and establish the initial project structure. This week focused on planning, repository setup, and introducing Docker to the project.
+
+Activities Performed
+
+Project requirements and objectives were reviewed and clearly defined.
+
+Team roles and responsibilities were assigned to ensure effective collaboration.
+
+A GitHub repository was created using official university accounts.
+
+The initial project directory structure was designed and implemented.
+
+Docker was introduced as the containerization platform for the project.
+
+A basic Dockerfile was created to prepare the environment for the C++ application.
+
+Version control practices such as branching and commit conventions were discussed and applied.
+
+Outcome
+
+By the end of Week 1, the project repository and development environment were successfully prepared. Docker was configured to support the application, and the team was ready to proceed with multi-container integration in the following weeks.
+
+Conclusion
+
+Week 1 laid the foundation for the entire project. Proper planning, environment setup, and early adoption of Docker ensured a structured and scalable development process for the System Programming project.
